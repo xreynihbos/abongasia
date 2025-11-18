@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cerita Interaktif Adel</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="story.css">
+</head>
+<body>
+
+<div class="container">
+    <img src="assets/foto.jpg" alt="Adel" class="profile-img">
+    <h1>Cerita Tentang Adel</h1>
+
+    <div class="story-section active" data-bg="#1e3c72">
+        <h2>Awal Perjalanan</h2>
+        <p data-text="Adel lahir di sebuah kota kecil dengan rasa ingin tahu yang besar. Sejak kecil, ia suka menjelajahi dunia sekitar, menulis cerita imajinatif, dan belajar hal-hal baru setiap hari."></p>
+    </div>
+
+    <div class="story-section" data-bg="#2a5298">
+        <h2>Masa Belajar</h2>
+        <p data-text="Seiring bertumbuh, Adel menemukan kecintaannya pada seni dan teknologi. Ia mulai bereksperimen dengan proyek-proyek kecil, dari menggambar ilustrasi hingga membuat halaman web sederhana."></p>
+    </div>
+
+    <div class="story-section" data-bg="#4b79a1">
+        <h2>Hari Ini</h2>
+        <p data-text="Sekarang, Adel menggabungkan kreativitas dan teknologi untuk membuat pengalaman digital yang menyenangkan dan inspiratif. Setiap karya menjadi bagian dari cerita hidupnya yang terus berkembang."></p>
+    </div>
+
+    <div class="story-section" data-bg="#6a11cb">
+        <h2>Mimpi dan Visi</h2>
+        <p data-text="Adel berharap bisa menciptakan dunia digital penuh cerita, di mana setiap orang dapat merasakan pengalaman yang menyentuh hati. Hidup adalah rangkaian kisah yang terus ditulis, dan karyanya menjadi bagian dari kisah itu."></p>
+    </div>
+
+    <div class="controls">
+        <button id="prevBtn">Previous</button>
+        <button id="skipBtn">Skip</button>
+        <button id="nextBtn">Next</button>
+        <button id="restartBtn">Restart</button>
+    </div>
+
+    <div class="progress-bar">
+        <div id="progress"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
